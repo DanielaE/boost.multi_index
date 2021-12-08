@@ -6,7 +6,9 @@
  * See http://www.boost.org/libs/multi_index for library home page.
  */
 
+#ifndef BOOST_CONFIG_HPP
 #include <boost/config.hpp>
+#endif
 
 #if !defined(BOOST_MULTI_INDEX_DETAIL_UNDEF_IF_CONSTEXPR_MACRO)
 

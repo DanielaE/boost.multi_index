@@ -40,7 +40,9 @@
 #pragma once
 #endif
 
-#include <boost/config.hpp> /* keep it first to prevent nasty warns in MSVC */
+#ifndef BOOST_CONFIG_HPP
+#include <boost/config.hpp>
+#endif
 #include <cstddef>
 #include <boost/multi_index/detail/allocator_traits.hpp>
 #include <boost/multi_index/detail/raw_ptr.hpp>

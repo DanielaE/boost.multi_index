@@ -13,7 +13,9 @@
 #pragma once
 #endif
 
-#include <boost/config.hpp> /* keep it first to prevent nasty warns in MSVC */
+#ifndef BOOST_CONFIG_HPP
+#include <boost/config.hpp>
+#endif
 #include <boost/detail/workaround.hpp>
 #include <boost/mpl/bind.hpp>
 #include <boost/mpl/reverse_iter_fold.hpp>

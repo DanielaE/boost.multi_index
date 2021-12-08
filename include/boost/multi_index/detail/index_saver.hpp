@@ -13,7 +13,9 @@
 #pragma once
 #endif
 
-#include <boost/config.hpp> /* keep it first to prevent nasty warns in MSVC */
+#ifndef BOOST_CONFIG_HPP
+#include <boost/config.hpp>
+#endif
 #include <boost/multi_index/detail/index_matcher.hpp>
 #include <boost/noncopyable.hpp>
 #include <boost/serialization/nvp.hpp>

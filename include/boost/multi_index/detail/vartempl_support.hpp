@@ -39,7 +39,9 @@
  * templates and move semantics natively.
  */
 
+#ifndef BOOST_CONFIG_HPP
 #include <boost/config.hpp>
+#endif
 
 #if defined(BOOST_NO_CXX11_RVALUE_REFERENCES)||\
     defined(BOOST_NO_CXX11_VARIADIC_TEMPLATES)

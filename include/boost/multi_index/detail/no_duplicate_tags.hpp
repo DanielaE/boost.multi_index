@@ -13,7 +13,9 @@
 #pragma once
 #endif
 
-#include <boost/config.hpp> /* keep it first to prevent nasty warns in MSVC */
+#ifndef BOOST_CONFIG_HPP
+#include <boost/config.hpp>
+#endif
 #include <boost/mpl/fold.hpp>
 #include <boost/mpl/set/set0.hpp>
 

@@ -13,7 +13,9 @@
 #pragma once
 #endif
 
+#ifndef BOOST_CONFIG_HPP
 #include <boost/config.hpp>
+#endif
 #include <boost/detail/workaround.hpp>
 
 /* In those compilers that do not accept the member template friend syntax,
